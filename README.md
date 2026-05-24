@@ -49,7 +49,7 @@ A premium, interactive web application to visualize and compare CPU Scheduling a
 ### Installation
 1. Clone the repository and navigate into the workspace:
    ```bash
-   cd CP
+   cd OS-Course-Project-4th-sem
    ```
 2. Install npm dependencies:
    ```bash
